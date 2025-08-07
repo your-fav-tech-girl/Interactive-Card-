@@ -3,7 +3,7 @@ import back from "../../src/assets/back.png";
 const CardBack = ({ cvc = "000" }) => {
 
   return (
-    <div className="w-[360px] h-[230px] sm:w-[380px] sm:h-[230px] md:w-[447px] md:h-[245px] rounded-xl absolute top-26 left-1/2 transform -translate-x-1/2 z-0 md:top-99 md:right-[42rem] md:left-auto md:-translate-x-0">
+    <div className="w-[360px] h-[230px] sm:w-[380px] sm:h-[230px] md:w-[447px] md:h-[245px] rounded-xl absolute top-26 left-1/2 transform -translate-x-1/2 z-0 md:top-99 md:right-[42rem] md:left-40 md:-translate-x-0">
 
       <img
         src={back}
